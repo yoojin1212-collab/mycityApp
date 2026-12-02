@@ -8,69 +8,69 @@
         "id": 1,
         "name": "ㅇㅇ 가챠샵",
         "description": "치이카와 종류가 많은 3층 규모의 가챠샵. 지하 1층에는 가챠로 채워져있고 1층과 2층에는 인형 종류도 판매함.",
-        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/chiikawa.webp"
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/gachashop_1.jpg"
       },
       {
         "id": 2,
         "name": "치이카와 오피셜 스토어",
         "description": "치이카와 공식 라이센스 스토어. 다양한 공식 제품이 매일 입고되어서 가볼만함.",
-        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/chiikawa.webp"
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/offstore_1.jpg"
       },
       {
         "id": 3,
         "name": "치이카와 테마 카페",
         "description": "치이카와 공식 콜라보 카페. 이곳에서만 살 수 있는 굿즈가 있어서 한 번 쯤 방문할만함. 빵 같은 메뉴들도 치이카와 모양임.",
-        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/chiikawa.webp"
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/themecafe_1.jpg"
       }
     ]
   },
   {
     "id": 2,
     "name": "리락쿠마",
-    "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/chiikawa.webp",
+    "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/rirakkuma.jpg",
     "spots": [
       {
         "id": 4,
         "name": "리락쿠마 오피셜 스토어",
         "description": "리락쿠마 공식 라이센스 스토어. 다양한 공식 제품이 있으며 방문 전 예약 필수.",
-        "img_src": ""
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/offstore_2.jpg"
       },
       {
         "id": 5,
         "name": "리락쿠마 팝업 스토어",
         "description": "리락쿠마 팝업 스토어. 크리스마스 컨셉 단기 팝업. 방문 전 예약 필수.",
-        "img_src": ""
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/popupstore_2.jpg"
       },
       {
         "id": 6,
         "name": "ㅁㅁ 가챠샵",
         "description": "리락쿠마 제품으로만 이뤄진 무인 가챠샵. 규모는 작지만 고전 제품도 많음.",
-        "img_src": ""
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/gachashop_2.jpg"
       }
     ]
   },
   {
     "id": 3,
     "name": "산리오",
-    "img_src:: "",
+    "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/sanrio.png",
     "spots": [
       {
         "id": 7,
         "name": "산리오 오피셜 스토어",
         "description": "산리오 공식 라이센스 스토어. 매 시즌별로 신제품 입고되어 자주 둘러보기 좋음.",
-        "img_src": ""
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/offstore_3.jpg"
       },
       {
         "id": 8,
         "name": "산리오 테마 카페",
         "description": "산리오 공식 테마 카페. 베이커리 컨셉 굿즈와 식기류 다수 판매함.",
-        "img_src": ""
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/themecafe_3.jpg"
       },
       {
         "id": 9,
         "name": "ㅁㅁ 피규어 스토어",
         "description": "산리오 제품이 많은 2층 규모의 피규어 스토어. 피규어뿐만 아니라 인형, 확정 가챠 등 입고됨.",
-        "img_src": ""
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/figureshop_3.jpg"
       }
     ]
   }
