@@ -29,7 +29,7 @@
         "description": "치이카와 공식 콜라보 카페. 이곳에서만 살 수 있는 굿즈가 있어서 한 번 쯤 방문할만함. 빵 같은 메뉴들도 치이카와 모양임.",
         "address": "서울 종로구 00로 43",
         "time": "11:00 - 21:00",
-        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/themecafe_1.jpg"
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/themecafe_1.png"
       }
     ]
   },
@@ -88,7 +88,7 @@
         "description": "산리오 공식 테마 카페. 베이커리 컨셉 굿즈와 식기류 다수 판매함.",
         "address": "서울 강남구 ㅁㅁ로 24",
         "time": "11:00 - 20:00",
-        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/themecafe_3.jpg"
+        "img_src": "https://raw.githubusercontent.com/yoojin1212-collab/mycityApp/main/themecafe_3.png"
       },
       {
         "id": 9,
